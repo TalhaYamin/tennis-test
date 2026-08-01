@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #eef1ff;
+  --color-primary: #353e6c;
+  --color-soft: #baccfd;
+  --color-blue: #1657ff;
+  --shadow-card: 0px 15px 40px rgba(222, 222, 222, 0.1);
+  --shadow-profile: 0px 50px 80px rgba(102, 30, 255, 0.2);
+}
+
+@theme inline {
+  --color-page: var(--bg-page);
+  --color-primary: var(--color-primary);
+  --color-soft: var(--color-soft);
+  --color-blue: var(--color-blue);
+  --font-sans: var(--font-poppins), -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-page);
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
